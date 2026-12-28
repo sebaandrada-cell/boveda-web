@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Our Vault · Bóveda</title>
+<meta property="og:title" content="Our Vault · Bóveda">
+<meta property="og:description" content="Invitation to a private group · Invitación a un grupo privado">
+<meta property="og:image" content="https://sebaandrada-cell.github.io/boveda-web/icon.png">
+<link rel="icon" href="../favicon.png">
+<link rel="stylesheet" href="../style.css">
+<script src="invite.js" defer></script>
+</head>
+<!-- Página de un enlace de invitación: /i/#CÓDIGO. El código lleva la clave del grupo; va detrás de # para que el
+     navegador no lo envíe a nadie. Esta página solo lo lee en el móvil (invite.js) y no carga nada de fuera. -->
+<body>
+<div class="wrap invite">
+  <header class="top">
+    <span class="brand"><img src="../icon.png" alt=""><span data-l="en">Our Vault</span><span data-l="es">Bóveda</span></span>
+    <span class="lang"><button type="button" data-set="en">EN</button> · <button type="button" data-set="es">ES</button></span>
+  </header>
+
+  <main id="ok" hidden>
+    <div data-l="en">
+      <h1>You’ve been invited to a private group</h1>
+      <p class="lead">Our Vault keeps encrypted photos that only the group can see. Anyone in it can delete them for everyone.</p>
+    </div>
+    <div data-l="es">
+      <h1>Te han invitado a un grupo privado</h1>
+      <p class="lead">Bóveda guarda fotos cifradas que solo ve el grupo. Cualquiera de dentro puede borrarlas para todos.</p>
+    </div>
+    <ol class="steps">
+      <li><div>
+        <div data-l="en">
+          <h3>Install the app</h3>
+          <p>Android only, for adults (18+). If you already have it, go to step 2.</p>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.boveda.app.apk">Go to Google Play</a>
+          <p class="note">Google Play says it isn’t available? It may still be in closed testing: <a href="../#test">join the test</a>.</p>
+        </div>
+        <div data-l="es">
+          <h3>Instala la app</h3>
+          <p>Solo hay para Android y es para mayores de 18 años. Si ya la tienes, ve al paso 2.</p>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.boveda.app.apk">Ir a Google Play</a>
+          <p class="note">¿Google Play dice que no está disponible? Puede que siga en prueba cerrada: <a href="../es/#probar">apúntate a la prueba</a>.</p>
+        </div>
+      </div></li>
+      <li><div>
+        <div data-l="en">
+          <h3>Come back here and join</h3>
+          <p>The link already has the code. You don’t need to type it.</p>
+          <a class="btn open" href="#">Open the invitation</a>
+          <p class="note">If the button does nothing, type this code in the app, under “Invitation code”:</p>
+        </div>
+        <div data-l="es">
+          <h3>Vuelve aquí y entra</h3>
+          <p>El código ya va en el enlace. No hay que escribirlo.</p>
+          <a class="btn open" href="#">Abrir la invitación</a>
+          <p class="note">Si el botón no hace nada, escribe este código en la app, en «Código de invitación»:</p>
+        </div>
+        <code id="code"></code>
+      </div></li>
+    </ol>
+    <p class="note" data-l="en">The link expires after 7 days. Don’t post it publicly: anyone who has it can join the group.</p>
+    <p class="note" data-l="es">El enlace caduca a los 7 días. No lo publiques: quien lo tenga puede entrar en el grupo.</p>
+  </main>
+
+  <main id="bad" hidden>
+    <div data-l="en">
+      <h1>This link is incomplete</h1>
+      <p class="lead">Ask for the invitation again and open the whole link.</p>
+    </div>
+    <div data-l="es">
+      <h1>Este enlace está incompleto</h1>
+      <p class="lead">Pide otra vez la invitación y abre el enlace entero.</p>
+    </div>
+  </main>
+  <noscript><p class="lead">This page needs JavaScript to read the code in the link. / Esta página necesita JavaScript para leer el código del enlace.</p></noscript>
+</div>
+</body>
+</html>
