@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Our Vault · private photos for you and your partner</title>
-<meta name="description" content="Free Android app to keep private photos with your partner or a group of up to 5. Photos are encrypted on your phone before upload. Looking for testers.">
+<meta name="description" content="Free Android app to keep private photos with your partner or a group of up to 5. Photos are encrypted on your phone before upload. In closed testing on Google Play.">
 <meta property="og:title" content="Our Vault · private photos for you and your partner">
-<meta property="og:description" content="Free Android app. Photos are encrypted on your phone and anyone in the group can delete them for everyone. Looking for testers.">
+<meta property="og:description" content="Free Android app. Photos are encrypted on your phone and anyone in the group can delete them for everyone. In closed testing on Google Play.">
 <meta property="og:image" content="../icon.png">
 <meta name="referrer" content="no-referrer">
 <link rel="icon" href="../favicon.png">
@@ -22,12 +22,12 @@
 
   <div class="hero">
     <div>
-      <span class="tag"><b>Looking for testers</b> · Android · Free · 18+</span>
+      <span class="tag"><b>In closed testing</b> · Android · Free · 18+</span>
       <h1>The photos that <em>don’t</em> belong in your gallery.</h1>
       <p class="lead">Our Vault is an app for keeping photos with your partner, or with a group of up to five people. They’re encrypted on your phone before they’re uploaded, and anyone in the group can delete them. When they’re gone, they’re gone for everyone.</p>
       <div class="cta">
         <a class="btn" href="#test">I’ll test it</a>
-        <small>I need 12 people before Google lets me publish.</small>
+        <small>It’s in closed testing on Google Play. You can join.</small>
       </div>
     </div>
 
@@ -66,7 +66,15 @@
       </div>
       <div>
         <h3><span class="k" style="background:var(--pink)"></span>Delete for everyone</h3>
-        <p>Anyone in the group can delete a photo without asking, and it’s gone for everyone. Photos never land in anyone’s gallery: you only see them inside the app.</p>
+        <p>Anyone in the group can delete a photo without asking. Whoever deletes it has 60 seconds to change their mind (you can turn that off in settings), and then it’s gone for everyone. Photos never land in anyone’s gallery: you only see them inside the app.</p>
+      </div>
+      <div>
+        <h3><span class="k" style="background:var(--violet)"></span>Covered when you open it</h3>
+        <p>When you open a group, no photo is showing. Tap the one you want and then “View photo”. They’re covered again when you go back to the group list or the app locks.</p>
+      </div>
+      <div>
+        <h3><span class="k" style="background:var(--pink)"></span>Report and block</h3>
+        <p>You can report a photo or a person without the group finding out. If you block someone, they leave the groups you share, the photos they uploaded are deleted, and you won’t end up in the same group again.</p>
       </div>
       <div>
         <h3><span class="k" style="background:var(--mint)"></span>No screenshots</h3>
@@ -84,9 +92,11 @@
   <div class="wrap">
     <h2>Where it stands</h2>
     <div class="honest">
-      <p>Our Vault is in a closed test on Google Play. The December release changed two important things: nobody gets a group’s key until someone in the group gives them access, and accounts are recovered only with your recovery code, which the server never has.</p>
-      <p>The code is open: you can read it, review it and suggest changes on <a href="https://github.com/sebaandrada-cell/boveda">GitHub</a>. If you’d rather skip Play, the <a href="https://github.com/sebaandrada-cell/boveda/releases/latest">signed APK</a> is there too.</p>
-      <p>It hasn’t had an outside audit yet, so use it to try it out, not for the most sensitive thing you own. If something looks off, tell me. That’s what the test is for.</p>
+      <p>Our Vault is still in a closed test on Google Play. The 14 days with 12 testers that Google asks for are done, but the app isn’t published for everyone yet.</p>
+      <p>Two important things changed in December: nobody gets a group’s key until someone in the group gives them access, and accounts are recovered only with your recovery code, which the server never has.</p>
+      <p>The code is open: you can read it, review it and suggest changes on <a href="https://github.com/sebaandrada-cell/boveda">GitHub</a>. If you’d rather skip Play, the <a href="https://github.com/sebaandrada-cell/boveda/releases/latest">signed APK</a> is there too. It can be a version or more behind Play and may not have everything described here, so check the number before you install it.</p>
+      <p>Also in December, <a href="https://github.com/CrisAlva1414">CrisAlva1414</a>, who has no connection to the project, reviewed the code on their own initiative. They found five problems, two of them serious. They’re fixed, and <a href="https://github.com/sebaandrada-cell/boveda/security/advisories/GHSA-9g2x-mhw8-pmpr">the report is public</a> (in Spanish).</p>
+      <p>That’s one person’s review, and the app has no certification. Use it to try it out, and keep the most sensitive thing you own out of it for now. If something looks off, tell me. That’s what the test is for.</p>
     </div>
   </div>
 </section>
@@ -94,7 +104,7 @@
 <section id="test">
   <div class="wrap">
     <h2>How to become a tester</h2>
-    <p class="sub">Google won’t let me publish until 12 people have kept the app installed for 14 days in a row. Three steps, about two minutes, from an Android phone.</p>
+    <p class="sub">Google’s minimum of 12 people is covered, but you can still join: the more people use it, the sooner the bugs show up. Three steps, about two minutes, from an Android phone.</p>
     <ol class="steps">
       <li><div>
         <h3>Join the testers group</h3>
@@ -107,8 +117,8 @@
         <a class="btn" href="https://play.google.com/apps/testing/com.boveda.app.apk">Accept the test</a>
       </div></li>
       <li><div>
-        <h3>Install it and keep it</h3>
-        <p>Get it from the Play Store. Keeping it installed for 14 days already helps; using it and telling me what breaks helps even more.</p>
+        <h3>Install it and try it</h3>
+        <p>Get it from the Play Store. Use it however you like and tell me what breaks or doesn’t make sense.</p>
         <a class="btn" href="https://play.google.com/store/apps/details?id=com.boveda.app.apk">Open in Play Store</a>
       </div></li>
     </ol>
@@ -125,7 +135,11 @@
       <dt>Is there an iPhone version?</dt>
       <dd>Not yet. Android first.</dd>
       <dt>Do I have to upload my own photos to help?</dt>
-      <dd>No. Installing it and opening it now and then is enough. Any photo works for trying it out.</dd>
+      <dd>No. Any photo works for trying it out.</dd>
+      <dt>What happens to my photos if I leave a group?</dt>
+      <dd>When you leave, you choose whether they’re deleted or stay. If someone removes you or you delete your account, they’re deleted.</dd>
+      <dt>When I delete a photo, is it really gone?</dt>
+      <dd>From the app and the server, yes. It can stay in backups for up to 61 days, encrypted, and not even I can see it. Anything someone has already seen or photographed can’t be taken back.</dd>
       <dt>Who’s behind it?</dt>
       <dd>Me, Sebastián, on my own. I publish it as Noviembrepunk.</dd>
       <dt>Does this page collect data?</dt>
@@ -136,7 +150,7 @@
 
 <footer>
   <div class="wrap">
-    Our Vault · Noviembrepunk · <a href="https://parejas.duckdns.org/privacy">App privacy policy</a> · <a href="https://parejas.duckdns.org/delete-account">Delete your account</a> · <a href="https://github.com/sebaandrada-cell/boveda">Source code (AGPL-3.0)</a>
+    Our Vault · Noviembrepunk · <a href="https://parejas.duckdns.org/privacy">App privacy policy</a> · <a href="https://parejas.duckdns.org/terms">Terms of use</a> · <a href="https://parejas.duckdns.org/delete-account">Delete your account</a> · <a href="https://github.com/sebaandrada-cell/boveda">Source code (AGPL-3.0)</a>
   </div>
 </footer>
 </body>
